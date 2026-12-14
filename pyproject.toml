@@ -1,0 +1,27 @@
+[project]
+name = "kcdb-data"
+version = "0.1.0.dev0"
+description = "Versioned BIPM KCDB datasets (reference data and CMCs) and the standalone tools that extract them"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "requests>=2.32,<3",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+    "ruff>=0.6",
+]
+
+[tool.uv]
+# Not an installable package: the root scripts import tools.* from the repository root (as in m-layer).
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+# The 2022 script is kept read-only until the new CLI reaches parity (docs/plan-v1.md, milestone 3-4).
+extend-exclude = ["legacy"]
