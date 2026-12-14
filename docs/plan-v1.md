@@ -68,7 +68,8 @@ query date, request bodies) so a release states exactly what was asked of the AP
 3. **Reference data** — client with retrying session and pagination, writer, manifest; tests with recorded
    fixtures (no network in CI).
 4. **CMCs** — physics search per metrology area; `global` tree, `sim` tree filtered on `rmo`; counts and
-   `versionApiKcdb` in the manifest.
+   `versionApiKcdb` in the manifest; report CMCs whose `kcdbServiceCategory` has no service classification
+   (the first extraction found 13 subservices without individual services, 11 of them AUV/V; see README).
 5. **Taxon links** — seed `curation/cmc_taxon_links.json` from the 189 links in the app's demo file (keyed by
    `kcdbCode`, with KCDB `id`); validator against a pinned measurand-taxonomy tag; report links whose CMC is no
    longer in the extract.

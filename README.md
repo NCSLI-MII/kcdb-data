@@ -43,6 +43,14 @@ GET requests (`--request-interval`, default 0.1 s, keeps it polite).
 | `quantities`, `nuclides`, `countries` | `referenceData/{quantity,nuclide,country}` | |
 | `service_classifications` | derived from the walk | id `area.branch.service.subservice.individual` (labels), plus `physics_code` and `kcdb_service_category` as used by CMC records |
 
+## Known upstream gaps
+
+Extraction of 2026-12-14 (API KCDB 1.0.13): 13 subservices have no individual services; the API answers 404, so
+they yield no `service_classifications` row (the manifest records `status_code` 404 for `individual_services`).
+Eleven are AUV/V vibration subservices that had individual services in 2024 (21.1–21.4, 22.1–22.4, 23.1, 23.2,
+30.1; about 430 physics CMCs were classified under them then); the other two are L/DimMet-6.7 "Not attributed 1"
+and PR/Fibre-7.11 "(inactive)". Milestone 4 reports CMCs whose `kcdbServiceCategory` has no classification.
+
 ## Development
 
 Requires [uv](https://docs.astral.sh/uv/) and Python 3.12+. Run commands from the repository root.
