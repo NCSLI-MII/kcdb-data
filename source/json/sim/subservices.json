@@ -1,0 +1,1574 @@
+[
+  {
+    "id": 1,
+    "label": "1",
+    "service_id": 1,
+    "value": "Pressure sensitivity level (air)"
+  },
+  {
+    "id": 2,
+    "label": "2",
+    "service_id": 1,
+    "value": "Free-field sensitivity level (air)"
+  },
+  {
+    "id": 3,
+    "label": "3",
+    "service_id": 1,
+    "value": "Diffuse field sensitivity level (air)"
+  },
+  {
+    "id": 4,
+    "label": "1",
+    "service_id": 2,
+    "value": "Single frequency sound calibrators"
+  },
+  {
+    "id": 5,
+    "label": "2",
+    "service_id": 2,
+    "value": "Multi-frequency sound calibrators"
+  },
+  {
+    "id": 6,
+    "label": "1",
+    "service_id": 3,
+    "value": "Response of sound measuring instruments"
+  },
+  {
+    "id": 7,
+    "label": "1",
+    "service_id": 4,
+    "value": "Reference couplers or artificial ears (air)"
+  },
+  {
+    "id": 8,
+    "label": "2",
+    "service_id": 4,
+    "value": "Mechanical couplers (air)"
+  },
+  {
+    "id": 9,
+    "label": "3",
+    "service_id": 4,
+    "value": "Impedance head force transducer"
+  },
+  {
+    "id": 10,
+    "label": "4",
+    "service_id": 4,
+    "value": "Impedance head force measuring chain"
+  },
+  {
+    "id": 11,
+    "label": "1",
+    "service_id": 5,
+    "value": "Output of reference sound sources"
+  },
+  {
+    "id": 12,
+    "label": "1",
+    "service_id": 6,
+    "value": "Response of audiometers"
+  },
+  {
+    "id": 13,
+    "label": "1",
+    "service_id": 7,
+    "value": "Acceleration measuring instrument"
+  },
+  {
+    "id": 14,
+    "label": "2",
+    "service_id": 7,
+    "value": "Acceleration calibrator"
+  },
+  {
+    "id": 15,
+    "label": "3",
+    "service_id": 7,
+    "value": "Acceleration measuring chain / accelerometer"
+  },
+  {
+    "id": 16,
+    "label": "4",
+    "service_id": 7,
+    "value": "Acceleration measuring chain"
+  },
+  {
+    "id": 17,
+    "label": "1",
+    "service_id": 8,
+    "value": "Angular acceleration measuring instrument"
+  },
+  {
+    "id": 18,
+    "label": "2",
+    "service_id": 8,
+    "value": "Angular acceleration calibrator"
+  },
+  {
+    "id": 19,
+    "label": "3",
+    "service_id": 8,
+    "value": "Angular acceleration measuring chain / accelerometer"
+  },
+  {
+    "id": 20,
+    "label": "4",
+    "service_id": 8,
+    "value": "Angular acceleration measuring chain"
+  },
+  {
+    "id": 21,
+    "label": "1",
+    "service_id": 9,
+    "value": "Force measuring instrument for mechanical impedance and mobility measurements or modal testing"
+  },
+  {
+    "id": 22,
+    "label": "2",
+    "service_id": 9,
+    "value": "Force measuring chain /force transducer for mechanical impedance and mobility measurements…"
+  },
+  {
+    "id": 23,
+    "label": "1",
+    "service_id": 10,
+    "value": "Vibration signal conditioner"
+  },
+  {
+    "id": 24,
+    "label": "1",
+    "service_id": 11,
+    "value": "Free-field sensitivity"
+  },
+  {
+    "id": 25,
+    "label": "2",
+    "service_id": 11,
+    "value": "Pressure sensitivity"
+  },
+  {
+    "id": 26,
+    "label": "1",
+    "service_id": 12,
+    "value": "Free-field sensitivity"
+  },
+  {
+    "id": 27,
+    "label": "2",
+    "service_id": 12,
+    "value": "Pressure sensitivity"
+  },
+  {
+    "id": 28,
+    "label": "1",
+    "service_id": 13,
+    "value": "Output from ultrasound transducer with generator"
+  },
+  {
+    "id": 29,
+    "label": "1",
+    "service_id": 14,
+    "value": "Output from ultrasound transducer"
+  },
+  {
+    "id": 30,
+    "label": "1",
+    "service_id": 15,
+    "value": "AC-DC voltage transfer"
+  },
+  {
+    "id": 31,
+    "label": "2",
+    "service_id": 15,
+    "value": "AC voltage up to 1100 V"
+  },
+  {
+    "id": 32,
+    "label": "3",
+    "service_id": 15,
+    "value": "AC voltage ratio up to 1100 V, atten & gain"
+  },
+  {
+    "id": 33,
+    "label": "1",
+    "service_id": 16,
+    "value": "AC-DC current transfer"
+  },
+  {
+    "id": 34,
+    "label": "2",
+    "service_id": 16,
+    "value": "AC current up to 100 A"
+  },
+  {
+    "id": 35,
+    "label": "3",
+    "service_id": 16,
+    "value": "AC current ratio up to 100 A"
+  },
+  {
+    "id": 36,
+    "label": "1",
+    "service_id": 17,
+    "value": "AC power and energy"
+  },
+  {
+    "id": 37,
+    "label": "1",
+    "service_id": 18,
+    "value": "DC voltage sources"
+  },
+  {
+    "id": 38,
+    "label": "2",
+    "service_id": 18,
+    "value": "DC voltage meters"
+  },
+  {
+    "id": 39,
+    "label": "3",
+    "service_id": 18,
+    "value": "DC voltage ratios"
+  },
+  {
+    "id": 40,
+    "label": "1",
+    "service_id": 19,
+    "value": "DC resistance standards and sources"
+  },
+  {
+    "id": 41,
+    "label": "2",
+    "service_id": 19,
+    "value": "DC resistance meters"
+  },
+  {
+    "id": 42,
+    "label": "3",
+    "service_id": 19,
+    "value": "DC resistance ratios"
+  },
+  {
+    "id": 43,
+    "label": "1",
+    "service_id": 20,
+    "value": "DC current sources"
+  },
+  {
+    "id": 44,
+    "label": "2",
+    "service_id": 20,
+    "value": "DC current meters"
+  },
+  {
+    "id": 45,
+    "label": "3",
+    "service_id": 20,
+    "value": "DC current ratios"
+  },
+  {
+    "id": 46,
+    "label": "1",
+    "service_id": 21,
+    "value": "Electric fields at freq. below 50 kHz"
+  },
+  {
+    "id": 47,
+    "label": "2",
+    "service_id": 21,
+    "value": "Magnetic fields at freq. below 50 kHz"
+  },
+  {
+    "id": 48,
+    "label": "3",
+    "service_id": 21,
+    "value": "Electromagnetic fields at freq. above 50 kHz"
+  },
+  {
+    "id": 49,
+    "label": "1",
+    "service_id": 22,
+    "value": "High DC voltage"
+  },
+  {
+    "id": 50,
+    "label": "2",
+    "service_id": 22,
+    "value": "High voltage impedance"
+  },
+  {
+    "id": 51,
+    "label": "3",
+    "service_id": 22,
+    "value": "AC high voltage and voltage transformers"
+  },
+  {
+    "id": 52,
+    "label": "4",
+    "service_id": 22,
+    "value": "Pulsed high voltage and current"
+  },
+  {
+    "id": 53,
+    "label": "5",
+    "service_id": 22,
+    "value": "Electric discharge"
+  },
+  {
+    "id": 54,
+    "label": "6",
+    "service_id": 22,
+    "value": "High AC current and current transformers"
+  },
+  {
+    "id": 55,
+    "label": "7",
+    "service_id": 22,
+    "value": "High DC current"
+  },
+  {
+    "id": 56,
+    "label": "1",
+    "service_id": 23,
+    "value": "AC resistance"
+  },
+  {
+    "id": 57,
+    "label": "2",
+    "service_id": 23,
+    "value": "Capacitance"
+  },
+  {
+    "id": 58,
+    "label": "3",
+    "service_id": 23,
+    "value": "Inductance"
+  },
+  {
+    "id": 59,
+    "label": "1",
+    "service_id": 24,
+    "value": "Electrical conductivity"
+  },
+  {
+    "id": 60,
+    "label": "2",
+    "service_id": 24,
+    "value": "Dielectric properties"
+  },
+  {
+    "id": 61,
+    "label": "3",
+    "service_id": 24,
+    "value": "Soft magnetic sheet and powder materials"
+  },
+  {
+    "id": 62,
+    "label": "4",
+    "service_id": 24,
+    "value": "Soft magnetic bulk material"
+  },
+  {
+    "id": 63,
+    "label": "5",
+    "service_id": 24,
+    "value": "Feebly magnetic, paramagnetic and diamagnetic material"
+  },
+  {
+    "id": 64,
+    "label": "6",
+    "service_id": 24,
+    "value": "Hard magnetic material"
+  },
+  {
+    "id": 65,
+    "label": "7",
+    "service_id": 24,
+    "value": "Magnetic data storage media"
+  },
+  {
+    "id": 66,
+    "label": "1",
+    "service_id": 25,
+    "value": "Electric charge"
+  },
+  {
+    "id": 67,
+    "label": "2",
+    "service_id": 25,
+    "value": "Phase angle"
+  },
+  {
+    "id": 68,
+    "label": "3",
+    "service_id": 25,
+    "value": "Current and voltage waveform"
+  },
+  {
+    "id": 69,
+    "label": "1",
+    "service_id": 26,
+    "value": "RF power"
+  },
+  {
+    "id": 70,
+    "label": "2",
+    "service_id": 26,
+    "value": "Scalar RF reflection coef. and attenuation"
+  },
+  {
+    "id": 71,
+    "label": "3",
+    "service_id": 26,
+    "value": "Scattering parameters (vectors)"
+  },
+  {
+    "id": 72,
+    "label": "4",
+    "service_id": 26,
+    "value": "Noise"
+  },
+  {
+    "id": 73,
+    "label": "5",
+    "service_id": 26,
+    "value": "Antenna properties"
+  },
+  {
+    "id": 74,
+    "label": "6",
+    "service_id": 26,
+    "value": "Signal and pulse characteristics"
+  },
+  {
+    "id": 75,
+    "label": "7",
+    "service_id": 26,
+    "value": "RF voltage and current"
+  },
+  {
+    "id": 76,
+    "label": "8",
+    "service_id": 26,
+    "value": "Lumped impedance - admittance"
+  },
+  {
+    "id": 77,
+    "label": "9",
+    "service_id": 26,
+    "value": "RF characteristic impedance"
+  },
+  {
+    "id": 78,
+    "label": "1",
+    "service_id": 27,
+    "value": "Length instruments"
+  },
+  {
+    "id": 79,
+    "label": "2",
+    "service_id": 27,
+    "value": "End standards"
+  },
+  {
+    "id": 80,
+    "label": "3",
+    "service_id": 27,
+    "value": "Line standards"
+  },
+  {
+    "id": 81,
+    "label": "4",
+    "service_id": 27,
+    "value": "Diameter standards"
+  },
+  {
+    "id": 82,
+    "label": "1",
+    "service_id": 28,
+    "value": "Angle by circle dividers"
+  },
+  {
+    "id": 83,
+    "label": "2",
+    "service_id": 28,
+    "value": "Small-angle generators"
+  },
+  {
+    "id": 84,
+    "label": "3",
+    "service_id": 28,
+    "value": "Angle instruments"
+  },
+  {
+    "id": 85,
+    "label": "4",
+    "service_id": 28,
+    "value": "Angle artefacts"
+  },
+  {
+    "id": 86,
+    "label": "5",
+    "service_id": 28,
+    "value": "Angle prisms"
+  },
+  {
+    "id": 87,
+    "label": "1",
+    "service_id": 29,
+    "value": "Flatness standards"
+  },
+  {
+    "id": 88,
+    "label": "2",
+    "service_id": 29,
+    "value": "Roundness standards"
+  },
+  {
+    "id": 89,
+    "label": "3",
+    "service_id": 29,
+    "value": "Straightness standards"
+  },
+  {
+    "id": 90,
+    "label": "4",
+    "service_id": 29,
+    "value": "Cylindricity standards"
+  },
+  {
+    "id": 91,
+    "label": "5",
+    "service_id": 29,
+    "value": "Optical standards"
+  },
+  {
+    "id": 92,
+    "label": "1",
+    "service_id": 30,
+    "value": "Surface texture standards"
+  },
+  {
+    "id": 93,
+    "label": "2",
+    "service_id": 30,
+    "value": "Screw standards"
+  },
+  {
+    "id": 94,
+    "label": "3",
+    "service_id": 30,
+    "value": "Gear standards"
+  },
+  {
+    "id": 95,
+    "label": "4",
+    "service_id": 30,
+    "value": "Coordinate Measuring Machine (CMM) artefacts"
+  },
+  {
+    "id": 96,
+    "label": "5",
+    "service_id": 30,
+    "value": "Two-dimension and three-dimension instruments"
+  },
+  {
+    "id": 97,
+    "label": "6",
+    "service_id": 30,
+    "value": "Hardness"
+  },
+  {
+    "id": 98,
+    "label": "1",
+    "service_id": 31,
+    "value": "Hand instruments"
+  },
+  {
+    "id": 99,
+    "label": "2",
+    "service_id": 31,
+    "value": "Pressure artefacts"
+  },
+  {
+    "id": 100,
+    "label": "3",
+    "service_id": 31,
+    "value": "Thermal expansivity"
+  },
+  {
+    "id": 101,
+    "label": "4",
+    "service_id": 31,
+    "value": "Long distance"
+  },
+  {
+    "id": 102,
+    "label": "5",
+    "service_id": 31,
+    "value": "Reference materials"
+  },
+  {
+    "id": 103,
+    "label": "6",
+    "service_id": 31,
+    "value": "Layer thickness"
+  },
+  {
+    "id": 104,
+    "label": "7",
+    "service_id": 31,
+    "value": "Not attributed 1"
+  },
+  {
+    "id": 105,
+    "label": "1",
+    "service_id": 32,
+    "value": "Laser radiations"
+  },
+  {
+    "id": 106,
+    "label": "2",
+    "service_id": 32,
+    "value": "Lamp radiations"
+  },
+  {
+    "id": 107,
+    "label": "1",
+    "service_id": 33,
+    "value": "Density of solid"
+  },
+  {
+    "id": 108,
+    "label": "2",
+    "service_id": 33,
+    "value": "Density of liquid"
+  },
+  {
+    "id": 109,
+    "label": "3",
+    "service_id": 33,
+    "value": "Refractive index of liquid"
+  },
+  {
+    "id": 110,
+    "label": "10",
+    "service_id": 34,
+    "value": "Fluid flow"
+  },
+  {
+    "id": 111,
+    "label": "1",
+    "service_id": 35,
+    "value": "Tension"
+  },
+  {
+    "id": 112,
+    "label": "2",
+    "service_id": 35,
+    "value": "Compression"
+  },
+  {
+    "id": 113,
+    "label": "3",
+    "service_id": 35,
+    "value": "Tension and compression"
+  },
+  {
+    "id": 114,
+    "label": "1",
+    "service_id": 36,
+    "value": "Mass standard"
+  },
+  {
+    "id": 115,
+    "label": "1",
+    "service_id": 37,
+    "value": "Absolute pressure"
+  },
+  {
+    "id": 116,
+    "label": "2",
+    "service_id": 37,
+    "value": "Gauge pressure"
+  },
+  {
+    "id": 117,
+    "label": "3",
+    "service_id": 37,
+    "value": "Differential pressure"
+  },
+  {
+    "id": 118,
+    "label": "4",
+    "service_id": 37,
+    "value": "Dynamic pressure"
+  },
+  {
+    "id": 119,
+    "label": "1",
+    "service_id": 38,
+    "value": "Torque"
+  },
+  {
+    "id": 120,
+    "label": "1",
+    "service_id": 39,
+    "value": "Certified Newtonian reference liquids"
+  },
+  {
+    "id": 121,
+    "label": "2",
+    "service_id": 39,
+    "value": "Capillary viscometers"
+  },
+  {
+    "id": 122,
+    "label": "3",
+    "service_id": 39,
+    "value": "Viscosity measurement of Newtonian liquids"
+  },
+  {
+    "id": 123,
+    "label": "1",
+    "service_id": 40,
+    "value": "Hardness"
+  },
+  {
+    "id": 124,
+    "label": "1",
+    "service_id": 41,
+    "value": "Gravity"
+  },
+  {
+    "id": 125,
+    "label": "1",
+    "service_id": 42,
+    "value": "Responsivity, spectral, power"
+  },
+  {
+    "id": 126,
+    "label": "10",
+    "service_id": 42,
+    "value": "Responsivity, UV, broadband radiant exposure"
+  },
+  {
+    "id": 127,
+    "label": "11",
+    "service_id": 42,
+    "value": "Responsitivity, solar, spectral, irradiance"
+  },
+  {
+    "id": 128,
+    "label": "2",
+    "service_id": 42,
+    "value": "Responsivity, spectral, irradiance"
+  },
+  {
+    "id": 129,
+    "label": "3",
+    "service_id": 42,
+    "value": "Responsivity, spectral, radiance"
+  },
+  {
+    "id": 130,
+    "label": "4",
+    "service_id": 42,
+    "value": "Responsivity, laser, power"
+  },
+  {
+    "id": 131,
+    "label": "5",
+    "service_id": 42,
+    "value": "Responsivity, laser, energy"
+  },
+  {
+    "id": 132,
+    "label": "6",
+    "service_id": 42,
+    "value": "Responsivity, solar, power"
+  },
+  {
+    "id": 133,
+    "label": "7",
+    "service_id": 42,
+    "value": "Responsivity, solar, irradiance"
+  },
+  {
+    "id": 134,
+    "label": "8",
+    "service_id": 42,
+    "value": "Responsivity, blackbody, total irradiance"
+  },
+  {
+    "id": 135,
+    "label": "9",
+    "service_id": 42,
+    "value": "Responsivity, UV, broadband irradiance"
+  },
+  {
+    "id": 136,
+    "label": "1",
+    "service_id": 43,
+    "value": "Irradiance, spectral"
+  },
+  {
+    "id": 137,
+    "label": "2",
+    "service_id": 43,
+    "value": "Radiance, spectral"
+  },
+  {
+    "id": 138,
+    "label": "3",
+    "service_id": 43,
+    "value": "Power, spectral total radiant"
+  },
+  {
+    "id": 139,
+    "label": "4",
+    "service_id": 43,
+    "value": "Radiant intensity, spectral"
+  },
+  {
+    "id": 140,
+    "label": "5",
+    "service_id": 43,
+    "value": "Radiant flux, spectral"
+  },
+  {
+    "id": 141,
+    "label": "1",
+    "service_id": 44,
+    "value": "Distribution temperature"
+  },
+  {
+    "id": 142,
+    "label": "2",
+    "service_id": 44,
+    "value": "Correlated colour temperature"
+  },
+  {
+    "id": 143,
+    "label": "3",
+    "service_id": 44,
+    "value": "Correlated colour temperature response"
+  },
+  {
+    "id": 144,
+    "label": "4",
+    "service_id": 44,
+    "value": "Colour, emitted"
+  },
+  {
+    "id": 145,
+    "label": "5",
+    "service_id": 44,
+    "value": "Chromaticity response"
+  },
+  {
+    "id": 146,
+    "label": "6",
+    "service_id": 44,
+    "value": "Colour rendering, Ra"
+  },
+  {
+    "id": 147,
+    "label": "7",
+    "service_id": 44,
+    "value": "Radiance, total"
+  },
+  {
+    "id": 148,
+    "label": "8",
+    "service_id": 44,
+    "value": "Radiant flux, total"
+  },
+  {
+    "id": 149,
+    "label": "1",
+    "service_id": 45,
+    "value": "Responsivity"
+  },
+  {
+    "id": 150,
+    "label": "10",
+    "service_id": 45,
+    "value": "Length"
+  },
+  {
+    "id": 151,
+    "label": "11",
+    "service_id": 45,
+    "value": "Fibre Polarization mode dispersion (inactive)"
+  },
+  {
+    "id": 152,
+    "label": "2",
+    "service_id": 45,
+    "value": "Wavelength"
+  },
+  {
+    "id": 153,
+    "label": "5",
+    "service_id": 45,
+    "value": "Attenuation"
+  },
+  {
+    "id": 154,
+    "label": "7",
+    "service_id": 45,
+    "value": "Chromatic dispersion"
+  },
+  {
+    "id": 155,
+    "label": "1",
+    "service_id": 46,
+    "value": "Transmittance, regular, spectral"
+  },
+  {
+    "id": 156,
+    "label": "10",
+    "service_id": 46,
+    "value": "Emittance, spectral"
+  },
+  {
+    "id": 157,
+    "label": "11",
+    "service_id": 46,
+    "value": "BRDF"
+  },
+  {
+    "id": 158,
+    "label": "12",
+    "service_id": 46,
+    "value": "Reflectance factor"
+  },
+  {
+    "id": 159,
+    "label": "13",
+    "service_id": 46,
+    "value": "Radiance factor"
+  },
+  {
+    "id": 160,
+    "label": "14",
+    "service_id": 46,
+    "value": "Luminescent radiance factor"
+  },
+  {
+    "id": 161,
+    "label": "15",
+    "service_id": 46,
+    "value": "Wavelength"
+  },
+  {
+    "id": 162,
+    "label": "16",
+    "service_id": 46,
+    "value": "Refractive index, spectral"
+  },
+  {
+    "id": 163,
+    "label": "17",
+    "service_id": 46,
+    "value": "Angle of rotation of polarization plane, spectral"
+  },
+  {
+    "id": 164,
+    "label": "18",
+    "service_id": 46,
+    "value": "Ellipsometric angles phi, delta, spectral"
+  },
+  {
+    "id": 165,
+    "label": "2",
+    "service_id": 46,
+    "value": "Transmittance, diffuse, spectral"
+  },
+  {
+    "id": 166,
+    "label": "3",
+    "service_id": 46,
+    "value": "Absorbance, regular, spectral"
+  },
+  {
+    "id": 167,
+    "label": "4",
+    "service_id": 46,
+    "value": "Absorbance, diffuse, spectral"
+  },
+  {
+    "id": 168,
+    "label": "5",
+    "service_id": 46,
+    "value": "Reflectance, diffuse, spectral"
+  },
+  {
+    "id": 169,
+    "label": "6",
+    "service_id": 46,
+    "value": "Reflectance, regular, spectral"
+  },
+  {
+    "id": 170,
+    "label": "7",
+    "service_id": 46,
+    "value": "Reflectance, hemispherical, spectral"
+  },
+  {
+    "id": 171,
+    "label": "9",
+    "service_id": 46,
+    "value": "Emissivity"
+  },
+  {
+    "id": 172,
+    "label": "1",
+    "service_id": 47,
+    "value": "Colour, surface, x, y, Y"
+  },
+  {
+    "id": 173,
+    "label": "10",
+    "service_id": 47,
+    "value": "Luminance coefficient"
+  },
+  {
+    "id": 174,
+    "label": "12",
+    "service_id": 47,
+    "value": "Whiteness"
+  },
+  {
+    "id": 175,
+    "label": "2",
+    "service_id": 47,
+    "value": "Colour, surface, Lab"
+  },
+  {
+    "id": 176,
+    "label": "3",
+    "service_id": 47,
+    "value": "Colour, transmitted, x, y, Y"
+  },
+  {
+    "id": 177,
+    "label": "4",
+    "service_id": 47,
+    "value": "Colour, transmitted, Lab"
+  },
+  {
+    "id": 178,
+    "label": "5",
+    "service_id": 47,
+    "value": "Retroreflectance"
+  },
+  {
+    "id": 179,
+    "label": "6",
+    "service_id": 47,
+    "value": "Gloss"
+  },
+  {
+    "id": 180,
+    "label": "7",
+    "service_id": 47,
+    "value": "Haze"
+  },
+  {
+    "id": 181,
+    "label": "9",
+    "service_id": 47,
+    "value": "Luminance factor"
+  },
+  {
+    "id": 182,
+    "label": "1",
+    "service_id": 48,
+    "value": "Luminous intensity"
+  },
+  {
+    "id": 183,
+    "label": "2",
+    "service_id": 48,
+    "value": "Illuminance responsivity"
+  },
+  {
+    "id": 184,
+    "label": "3",
+    "service_id": 48,
+    "value": "Luminous flux"
+  },
+  {
+    "id": 185,
+    "label": "4",
+    "service_id": 48,
+    "value": "Illuminance"
+  },
+  {
+    "id": 186,
+    "label": "5",
+    "service_id": 48,
+    "value": "Luminance"
+  },
+  {
+    "id": 187,
+    "label": "6",
+    "service_id": 48,
+    "value": "Luminance responsivity"
+  },
+  {
+    "id": 188,
+    "label": "7",
+    "service_id": 48,
+    "value": "Averaged luminous intensity"
+  },
+  {
+    "id": 189,
+    "label": "8",
+    "service_id": 48,
+    "value": "Luminous exposure"
+  },
+  {
+    "id": 190,
+    "label": "1",
+    "service_id": 49,
+    "value": "Dew-point hygrometers"
+  },
+  {
+    "id": 191,
+    "label": "2",
+    "service_id": 49,
+    "value": "Psychrometers"
+  },
+  {
+    "id": 192,
+    "label": "3",
+    "service_id": 49,
+    "value": "Relative humidity sensors"
+  },
+  {
+    "id": 193,
+    "label": "4",
+    "service_id": 49,
+    "value": "Other hygrometers"
+  },
+  {
+    "id": 194,
+    "label": "1",
+    "service_id": 50,
+    "value": "Dew-point generators"
+  },
+  {
+    "id": 195,
+    "label": "2",
+    "service_id": 50,
+    "value": "Relative humidity generators"
+  },
+  {
+    "id": 196,
+    "label": "3",
+    "service_id": 50,
+    "value": "Flow mixing"
+  },
+  {
+    "id": 197,
+    "label": "4",
+    "service_id": 50,
+    "value": "Permeation tube, diffusion tube"
+  },
+  {
+    "id": 198,
+    "label": "1",
+    "service_id": 51,
+    "value": "Salt solutions (saturated, unsaturated)"
+  },
+  {
+    "id": 199,
+    "label": "2",
+    "service_id": 51,
+    "value": "Reference gases"
+  },
+  {
+    "id": 200,
+    "label": "1",
+    "service_id": 52,
+    "value": "Primary fixed-point cells"
+  },
+  {
+    "id": 201,
+    "label": "2",
+    "service_id": 52,
+    "value": "Complete apparatus realizing fixed-points"
+  },
+  {
+    "id": 202,
+    "label": "3",
+    "service_id": 52,
+    "value": "Standard platinum resistance therm. (SPRTs)"
+  },
+  {
+    "id": 203,
+    "label": "4",
+    "service_id": 52,
+    "value": "Standard radiation thermometers"
+  },
+  {
+    "id": 204,
+    "label": "1",
+    "service_id": 53,
+    "value": "Secondary fixed-point cells and apparatus"
+  },
+  {
+    "id": 205,
+    "label": "2",
+    "service_id": 53,
+    "value": "Resistance thermometers"
+  },
+  {
+    "id": 206,
+    "label": "3",
+    "service_id": 53,
+    "value": "Thermocouples"
+  },
+  {
+    "id": 207,
+    "label": "4",
+    "service_id": 53,
+    "value": "Liquid-in-glass thermometers"
+  },
+  {
+    "id": 208,
+    "label": "5",
+    "service_id": 53,
+    "value": "Radiation thermometry"
+  },
+  {
+    "id": 209,
+    "label": "6",
+    "service_id": 53,
+    "value": "Other thermometers"
+  },
+  {
+    "id": 210,
+    "label": "7",
+    "service_id": 53,
+    "value": "Temperature sensors with display unit"
+  },
+  {
+    "id": 211,
+    "label": "8",
+    "service_id": 53,
+    "value": "Other measurement services"
+  },
+  {
+    "id": 212,
+    "label": "1",
+    "service_id": 54,
+    "value": "Thermal transport property"
+  },
+  {
+    "id": 213,
+    "label": "2",
+    "service_id": 54,
+    "value": "Caloric property"
+  },
+  {
+    "id": 214,
+    "label": "3",
+    "service_id": 54,
+    "value": "Radiative property"
+  },
+  {
+    "id": 215,
+    "label": "4",
+    "service_id": 54,
+    "value": "Thermo-mechanical property"
+  },
+  {
+    "id": 216,
+    "label": "1",
+    "service_id": 55,
+    "value": "Standard frequency source"
+  },
+  {
+    "id": 217,
+    "label": "2",
+    "service_id": 55,
+    "value": "General frequency source"
+  },
+  {
+    "id": 218,
+    "label": "3",
+    "service_id": 55,
+    "value": "Frequency meter"
+  },
+  {
+    "id": 219,
+    "label": "1",
+    "service_id": 56,
+    "value": "Period source"
+  },
+  {
+    "id": 220,
+    "label": "2",
+    "service_id": 56,
+    "value": "Time interval source"
+  },
+  {
+    "id": 221,
+    "label": "3",
+    "service_id": 56,
+    "value": "Period meter"
+  },
+  {
+    "id": 222,
+    "label": "4",
+    "service_id": 56,
+    "value": "Time interval meter"
+  },
+  {
+    "id": 223,
+    "label": "1",
+    "service_id": 57,
+    "value": "Local clock"
+  },
+  {
+    "id": 224,
+    "label": "2",
+    "service_id": 57,
+    "value": "Remote clock"
+  },
+  {
+    "id": 256,
+    "label": "5",
+    "service_id": 27,
+    "value": "Standards of 1D Dimensions"
+  },
+  {
+    "id": 257,
+    "label": "3",
+    "service_id": 45,
+    "value": "Modal properties"
+  },
+  {
+    "id": 258,
+    "label": "8",
+    "service_id": 45,
+    "value": "Polarization mode dispersion"
+  },
+  {
+    "id": 259,
+    "label": "1",
+    "service_id": 64,
+    "value": "Radiation thermometry"
+  },
+  {
+    "id": 260,
+    "label": "12",
+    "service_id": 42,
+    "value": "Responsivity, terrestrial irradiance"
+  },
+  {
+    "id": 261,
+    "label": "1",
+    "service_id": 65,
+    "value": "Frequency response"
+  },
+  {
+    "id": 262,
+    "label": "2",
+    "service_id": 65,
+    "value": "Shock response"
+  },
+  {
+    "id": 263,
+    "label": "1",
+    "service_id": 66,
+    "value": "Acceleration output"
+  },
+  {
+    "id": 264,
+    "label": "2",
+    "service_id": 66,
+    "value": "Shock output"
+  },
+  {
+    "id": 265,
+    "label": "1",
+    "service_id": 67,
+    "value": "Charge sensitivity"
+  },
+  {
+    "id": 266,
+    "label": "2",
+    "service_id": 67,
+    "value": "Shock charge sensitivity"
+  },
+  {
+    "id": 267,
+    "label": "3",
+    "service_id": 67,
+    "value": "Voltage sensitivity"
+  },
+  {
+    "id": 268,
+    "label": "4",
+    "service_id": 67,
+    "value": "Shock voltage sensitivity"
+  },
+  {
+    "id": 269,
+    "label": "5",
+    "service_id": 67,
+    "value": "Current sensitivity"
+  },
+  {
+    "id": 270,
+    "label": "6",
+    "service_id": 67,
+    "value": "Shock current sensitivity"
+  },
+  {
+    "id": 271,
+    "label": "1",
+    "service_id": 68,
+    "value": "Angular acceleration response"
+  },
+  {
+    "id": 272,
+    "label": "1",
+    "service_id": 69,
+    "value": "Angular acceleration output"
+  },
+  {
+    "id": 273,
+    "label": "1",
+    "service_id": 70,
+    "value": "Charge sensitivity"
+  },
+  {
+    "id": 274,
+    "label": "3",
+    "service_id": 70,
+    "value": "Voltage sensitivity"
+  },
+  {
+    "id": 275,
+    "label": "5",
+    "service_id": 70,
+    "value": "Current sensitivity"
+  },
+  {
+    "id": 276,
+    "label": "1",
+    "service_id": 71,
+    "value": "Frequency response"
+  },
+  {
+    "id": 277,
+    "label": "2",
+    "service_id": 71,
+    "value": "Shock response"
+  },
+  {
+    "id": 278,
+    "label": "1",
+    "service_id": 72,
+    "value": "Charge sensitivity"
+  },
+  {
+    "id": 279,
+    "label": "2",
+    "service_id": 72,
+    "value": "Shock charge sensitivity"
+  },
+  {
+    "id": 280,
+    "label": "3",
+    "service_id": 72,
+    "value": "Voltage sensitivity"
+  },
+  {
+    "id": 281,
+    "label": "4",
+    "service_id": 72,
+    "value": "Shock voltage sensitivity"
+  },
+  {
+    "id": 282,
+    "label": "1",
+    "service_id": 73,
+    "value": "Charge sensitivity"
+  },
+  {
+    "id": 283,
+    "label": "2",
+    "service_id": 73,
+    "value": "Voltage sensitivity"
+  },
+  {
+    "id": 284,
+    "label": "3",
+    "service_id": 73,
+    "value": "Current Sensitivity"
+  },
+  {
+    "id": 285,
+    "label": "2",
+    "service_id": 68,
+    "value": "Shock response"
+  },
+  {
+    "id": 286,
+    "label": "2",
+    "service_id": 69,
+    "value": "Angular shock output"
+  },
+  {
+    "id": 287,
+    "label": "2",
+    "service_id": 70,
+    "value": "Shock charge sensitivity"
+  },
+  {
+    "id": 288,
+    "label": "4",
+    "service_id": 70,
+    "value": "Shock voltage sensitivity"
+  },
+  {
+    "id": 289,
+    "label": "6",
+    "service_id": 70,
+    "value": "Shock current sensitivity"
+  },
+  {
+    "id": 290,
+    "label": "5",
+    "service_id": 72,
+    "value": "Current sensitivity"
+  },
+  {
+    "id": 291,
+    "label": "6",
+    "service_id": 72,
+    "value": "Shock Current sensitivity"
+  },
+  {
+    "id": 292,
+    "label": "4",
+    "service_id": 1,
+    "value": "Electrostatic actuator normalized response"
+  },
+  {
+    "id": 293,
+    "label": "2",
+    "service_id": 17,
+    "value": "DC power and energy"
+  }
+]

@@ -23,6 +23,8 @@ Run from the repo root: root entry points import `tools.*`.
 
 ```bash
 uv sync --frozen --all-groups
+uv run python extract_kcdb_json.py                 # needs the public KCDB API; writes source/json/<profile>/
+uv run python extract_kcdb_json.py --profile sim --dry-run --log-level DEBUG
 uv run pytest -q                                  # all tests
 uv run ruff check --select E9,F63,F7,F82,F811 .   # error-only lint, as in CI
 uv lock --check                                   # CI fails if uv.lock is stale
@@ -35,13 +37,17 @@ tools, not there. Ruff excludes `legacy/`.
 
 ## Architecture
 
-Current: scaffold only (`tools/` empty). Target, mirroring m-layer (read `../m-layer/CLAUDE.md` and its `tools/`
-before adding a tool; reuse its class names, CLI flags and manifest shape):
+Mirrors m-layer (read `../m-layer/CLAUDE.md` and its `tools/` before adding a tool; reuse its class names, CLI flags
+and manifest shape). Milestone 3 (reference data) is in place; CMCs, taxon links and releases follow:
 - Thin root CLIs (`extract_kcdb_json.py`, `build_release.py`, `validate_taxon_links.py`) over `tools/`.
-- `tools/kcdb_api_extractor.py`: `KcdbApiExtractConfig` → `KcdbApiClient` (requests session with retry, GET
-  reference data, POST CMC search paged until an empty `data` page) → `StableJsonDatasetWriter` (rows sorted by
-  `id`, deterministic JSON, sha256 per file, unchanged files not rewritten) → `manifest.json`.
-- Profiles in `profiles/<name>.json` (areas, countries and the source of the country list).
+- `tools/kcdb_api_extractor.py`: `KcdbApiExtractConfig` (collections via `default_collection_configs()`: walked
+  collections declare `parent`/`parent_param`/`parent_key`; `DERIVED_COLLECTIONS`) → `KcdbApiClient` (retrying
+  GET session; a 404 means "no children" and yields no rows) → `KcdbApiExtractor.run()` fetches once, derives
+  `service_classifications`, then writes every profile tree with `StableJsonDatasetWriter` (copied from m-layer:
+  deterministic JSON, sha256, unchanged files not rewritten) and a manifest with a `parameters` block.
+- Profiles are `DEFAULT_PROFILES` in code: `global`, and `sim` (`cmc_filter={"rmo": "SIM"}`, applied to CMCs from
+  milestone 4). Adding a collection touches `default_collection_configs()` and the committed manifests;
+  `tests/test_manifests.py` checks committed trees against the extractor.
 - Tests never touch the network: recorded fixtures and fake sessions.
 
 ## Workflow

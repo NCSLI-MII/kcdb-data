@@ -1,0 +1,125 @@
+{
+  "collections": {
+    "branches": {
+      "changed": true,
+      "endpoint": "/referenceData/branch?areaId={metrology_areas.id}",
+      "file": "branches.json",
+      "request_count": 7,
+      "row_count": 32,
+      "sha256": "d83c36ec41ca792fbac207de47c1db42db1b0de05684bea10963fc569d3bad83",
+      "skipped_write": false,
+      "status_code": 200
+    },
+    "countries": {
+      "changed": true,
+      "endpoint": "/referenceData/country",
+      "file": "countries.json",
+      "request_count": 1,
+      "row_count": 107,
+      "sha256": "99ad62ed920b83b16abf05bad5c11095f715c44b83943f654231ef365bbc45e2",
+      "skipped_write": false,
+      "status_code": 200
+    },
+    "individual_services": {
+      "changed": true,
+      "endpoint": "/referenceData/individualService?subServiceId={subservices.id}",
+      "file": "individual_services.json",
+      "request_count": 262,
+      "row_count": 590,
+      "sha256": "db412b083b0d997cfa296c4d90ed40eda5f148482b9c907248afe057cf2f358b",
+      "skipped_write": false,
+      "status_code": 404
+    },
+    "metrology_areas": {
+      "changed": true,
+      "endpoint": "/referenceData/metrologyArea?domainCode=PHYSICS",
+      "file": "metrology_areas.json",
+      "request_count": 1,
+      "row_count": 7,
+      "sha256": "3740c92b6db05519cdb5bf7399966dc9f4f2a942f34f5036100aa55eca75478a",
+      "skipped_write": false,
+      "status_code": 200
+    },
+    "nuclides": {
+      "changed": true,
+      "endpoint": "/referenceData/nuclide",
+      "file": "nuclides.json",
+      "request_count": 1,
+      "row_count": 174,
+      "sha256": "8ec91bddca5fc61015aab37c100b78c71ac26a042e553e620b277526c1529dbb",
+      "skipped_write": false,
+      "status_code": 200
+    },
+    "quantities": {
+      "changed": true,
+      "endpoint": "/referenceData/quantity",
+      "file": "quantities.json",
+      "request_count": 1,
+      "row_count": 1936,
+      "sha256": "65db7c0c5bba85c4078dabe51a6b57e93ed74e9eb8e83efe972da401b7716939",
+      "skipped_write": false,
+      "status_code": 200
+    },
+    "service_classifications": {
+      "changed": true,
+      "endpoint": "derived: metrology_areas → branches → services → subservices → individual_services",
+      "file": "service_classifications.json",
+      "request_count": 0,
+      "row_count": 590,
+      "sha256": "ed4d8f2e3f36ccef7e09fd5bcf58ea1e50947e80389e75446407cf3d41f52eab",
+      "skipped_write": false,
+      "status_code": null
+    },
+    "services": {
+      "changed": true,
+      "endpoint": "/referenceData/service?branchId={branches.id}",
+      "file": "services.json",
+      "request_count": 32,
+      "row_count": 67,
+      "sha256": "3ee95bb7c97612262cceefaccdf25a440c53b5f6f9780e13e96d0ac8bea194a3",
+      "skipped_write": false,
+      "status_code": 200
+    },
+    "subservices": {
+      "changed": true,
+      "endpoint": "/referenceData/subService?serviceId={services.id}",
+      "file": "subservices.json",
+      "request_count": 67,
+      "row_count": 262,
+      "sha256": "f7586c61995a2c8d45c2089028aaf5126b43a53b8841bc7f7ebbe5b1bab2e2fa",
+      "skipped_write": false,
+      "status_code": 200
+    }
+  },
+  "dataset_name": "kcdb",
+  "generated_at_utc": "2026-12-14T20:40:30+00:00",
+  "parameters": {
+    "cmc_filter": null,
+    "description": "All countries",
+    "profile": "global",
+    "query_date": "2026-12-14"
+  },
+  "source": {
+    "base_url": "https://www.bipm.org/api/kcdb",
+    "type": "api"
+  },
+  "summary": {
+    "changed_files": [
+      "source/json/global/metrology_areas.json",
+      "source/json/global/branches.json",
+      "source/json/global/services.json",
+      "source/json/global/subservices.json",
+      "source/json/global/individual_services.json",
+      "source/json/global/quantities.json",
+      "source/json/global/nuclides.json",
+      "source/json/global/countries.json",
+      "source/json/global/service_classifications.json"
+    ],
+    "collection_count": 9,
+    "total_rows": 3765
+  },
+  "tool": {
+    "name": "kcdb-api-extractor",
+    "version": "0.1.0"
+  }
+}

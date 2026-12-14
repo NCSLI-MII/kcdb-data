@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "label": "AUV",
+    "value": "Acoustics, Ultrasound, Vibration"
+  },
+  {
+    "id": 2,
+    "label": "EM",
+    "value": "Electricity and Magnetism"
+  },
+  {
+    "id": 3,
+    "label": "L",
+    "value": "Length"
+  },
+  {
+    "id": 4,
+    "label": "M",
+    "value": "Mass and related quantities"
+  },
+  {
+    "id": 5,
+    "label": "PR",
+    "value": "Photometry and Radiometry"
+  },
+  {
+    "id": 6,
+    "label": "T",
+    "value": "Thermometry"
+  },
+  {
+    "id": 7,
+    "label": "TF",
+    "value": "Time and Frequency"
+  }
+]

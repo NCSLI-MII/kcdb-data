@@ -1,0 +1,872 @@
+[
+  {
+    "id": 1,
+    "label": "C-14",
+    "value": "C-14"
+  },
+  {
+    "id": 2,
+    "label": "Br-82",
+    "value": "Br-82"
+  },
+  {
+    "id": 3,
+    "label": "Ce-144",
+    "value": "Ce-144"
+  },
+  {
+    "id": 4,
+    "label": "Hg-203",
+    "value": "Hg-203"
+  },
+  {
+    "id": 5,
+    "label": "Pm-147",
+    "value": "Pm-147"
+  },
+  {
+    "id": 6,
+    "label": "Eu-152",
+    "value": "Eu-152"
+  },
+  {
+    "id": 7,
+    "label": "Gd-153",
+    "value": "Gd-153"
+  },
+  {
+    "id": 8,
+    "label": "Tm-170",
+    "value": "Tm-170"
+  },
+  {
+    "id": 9,
+    "label": "Ir-192",
+    "value": "Ir-192"
+  },
+  {
+    "id": 10,
+    "label": "Hg-197",
+    "value": "Hg-197"
+  },
+  {
+    "id": 11,
+    "label": "Tl-204",
+    "value": "Tl-204"
+  },
+  {
+    "id": 12,
+    "label": "Po-210",
+    "value": "Po-210"
+  },
+  {
+    "id": 13,
+    "label": "Pb-210",
+    "value": "Pb-210"
+  },
+  {
+    "id": 14,
+    "label": "Ra-226",
+    "value": "Ra-226"
+  },
+  {
+    "id": 15,
+    "label": "Am-241",
+    "value": "Am-241"
+  },
+  {
+    "id": 16,
+    "label": "Co-60",
+    "value": "Co-60"
+  },
+  {
+    "id": 17,
+    "label": "Sr-90",
+    "value": "Sr-90"
+  },
+  {
+    "id": 18,
+    "label": "Cs-137",
+    "value": "Cs-137"
+  },
+  {
+    "id": 19,
+    "label": "Pu-239",
+    "value": "Pu-239"
+  },
+  {
+    "id": 20,
+    "label": "U-nat",
+    "value": "U-nat"
+  },
+  {
+    "id": 21,
+    "label": "Sr-85",
+    "value": "Sr-85"
+  },
+  {
+    "id": 22,
+    "label": "Rb-86",
+    "value": "Rb-86"
+  },
+  {
+    "id": 23,
+    "label": "Y-88",
+    "value": "Y-88"
+  },
+  {
+    "id": 24,
+    "label": "Sr-89",
+    "value": "Sr-89"
+  },
+  {
+    "id": 25,
+    "label": "Y-90",
+    "value": "Y-90"
+  },
+  {
+    "id": 26,
+    "label": "Zr-95",
+    "value": "Zr-95"
+  },
+  {
+    "id": 27,
+    "label": "Nb-95",
+    "value": "Nb-95"
+  },
+  {
+    "id": 28,
+    "label": "Mo-99",
+    "value": "Mo-99"
+  },
+  {
+    "id": 29,
+    "label": "Tc-99m",
+    "value": "Tc-99m"
+  },
+  {
+    "id": 30,
+    "label": "Ru-103",
+    "value": "Ru-103"
+  },
+  {
+    "id": 31,
+    "label": "Ru-106",
+    "value": "Ru-106"
+  },
+  {
+    "id": 32,
+    "label": "Cd-109",
+    "value": "Cd-109"
+  },
+  {
+    "id": 33,
+    "label": "Cr-51",
+    "value": "Cr-51"
+  },
+  {
+    "id": 34,
+    "label": "Ga-67",
+    "value": "Ga-67"
+  },
+  {
+    "id": 35,
+    "label": "In-111",
+    "value": "In-111"
+  },
+  {
+    "id": 36,
+    "label": "I-131",
+    "value": "I-131"
+  },
+  {
+    "id": 37,
+    "label": "Kr-85",
+    "value": "Kr-85"
+  },
+  {
+    "id": 38,
+    "label": "Xe-133",
+    "value": "Xe-133"
+  },
+  {
+    "id": 39,
+    "label": "Th-232",
+    "value": "Th-232"
+  },
+  {
+    "id": 40,
+    "label": "K-40",
+    "value": "K-40"
+  },
+  {
+    "id": 41,
+    "label": "H-3",
+    "value": "H-3"
+  },
+  {
+    "id": 42,
+    "label": "Be-7",
+    "value": "Be-7"
+  },
+  {
+    "id": 43,
+    "label": "Na-22",
+    "value": "Na-22"
+  },
+  {
+    "id": 44,
+    "label": "Na-24",
+    "value": "Na-24"
+  },
+  {
+    "id": 45,
+    "label": "P-32",
+    "value": "P-32"
+  },
+  {
+    "id": 46,
+    "label": "S-35",
+    "value": "S-35"
+  },
+  {
+    "id": 47,
+    "label": "K-42",
+    "value": "K-42"
+  },
+  {
+    "id": 48,
+    "label": "Ca-45",
+    "value": "Ca-45"
+  },
+  {
+    "id": 49,
+    "label": "Mn-54",
+    "value": "Mn-54"
+  },
+  {
+    "id": 50,
+    "label": "Fe-55",
+    "value": "Fe-55"
+  },
+  {
+    "id": 51,
+    "label": "Sn-113",
+    "value": "Sn-113"
+  },
+  {
+    "id": 52,
+    "label": "Sb-124",
+    "value": "Sb-124"
+  },
+  {
+    "id": 53,
+    "label": "I-125",
+    "value": "I-125"
+  },
+  {
+    "id": 54,
+    "label": "I-129",
+    "value": "I-129"
+  },
+  {
+    "id": 55,
+    "label": "Te-132",
+    "value": "Te-132"
+  },
+  {
+    "id": 56,
+    "label": "Ba-133",
+    "value": "Ba-133"
+  },
+  {
+    "id": 57,
+    "label": "Cs-134",
+    "value": "Cs-134"
+  },
+  {
+    "id": 58,
+    "label": "Ce-139",
+    "value": "Ce-139"
+  },
+  {
+    "id": 59,
+    "label": "Ce-141",
+    "value": "Ce-141"
+  },
+  {
+    "id": 60,
+    "label": "Rn-222",
+    "value": "Rn-222"
+  },
+  {
+    "id": 61,
+    "label": "Co-57",
+    "value": "Co-57"
+  },
+  {
+    "id": 62,
+    "label": "Co-56",
+    "value": "Co-56"
+  },
+  {
+    "id": 63,
+    "label": "Co-58",
+    "value": "Co-58"
+  },
+  {
+    "id": 64,
+    "label": "Fe-59",
+    "value": "Fe-59"
+  },
+  {
+    "id": 65,
+    "label": "Ni-63",
+    "value": "Ni-63"
+  },
+  {
+    "id": 66,
+    "label": "Cu-64",
+    "value": "Cu-64"
+  },
+  {
+    "id": 67,
+    "label": "Zn-65",
+    "value": "Zn-65"
+  },
+  {
+    "id": 68,
+    "label": "Se-75",
+    "value": "Se-75"
+  },
+  {
+    "id": 69,
+    "label": "As-76",
+    "value": "As-76"
+  },
+  {
+    "id": 70,
+    "label": "Th-228",
+    "value": "Th-228"
+  },
+  {
+    "id": 71,
+    "label": "Sr-90/Y-90",
+    "value": "Sr-90/Y-90"
+  },
+  {
+    "id": 72,
+    "label": "Sc-46",
+    "value": "Sc-46"
+  },
+  {
+    "id": 73,
+    "label": "F-18",
+    "value": "F-18"
+  },
+  {
+    "id": 74,
+    "label": "Tl-201",
+    "value": "Tl-201"
+  },
+  {
+    "id": 75,
+    "label": "Yb-169",
+    "value": "Yb-169"
+  },
+  {
+    "id": 76,
+    "label": "Cl-36",
+    "value": "Cl-36"
+  },
+  {
+    "id": 77,
+    "label": "Au-198",
+    "value": "Au-198"
+  },
+  {
+    "id": 78,
+    "label": "Au-199",
+    "value": "Au-199"
+  },
+  {
+    "id": 79,
+    "label": "Ca-47",
+    "value": "Ca-47"
+  },
+  {
+    "id": 80,
+    "label": "Mn-56",
+    "value": "Mn-56"
+  },
+  {
+    "id": 81,
+    "label": "Pb-203",
+    "value": "Pb-203"
+  },
+  {
+    "id": 82,
+    "label": "Re-188",
+    "value": "Re-188"
+  },
+  {
+    "id": 83,
+    "label": "Ho-166m",
+    "value": "Ho-166m"
+  },
+  {
+    "id": 84,
+    "label": "Eu-154",
+    "value": "Eu-154"
+  },
+  {
+    "id": 85,
+    "label": "Sc-47",
+    "value": "Sc-47"
+  },
+  {
+    "id": 86,
+    "label": "Sm-153",
+    "value": "Sm-153"
+  },
+  {
+    "id": 87,
+    "label": "Sr-87m",
+    "value": "Sr-87m"
+  },
+  {
+    "id": 88,
+    "label": "Tb-160",
+    "value": "Tb-160"
+  },
+  {
+    "id": 89,
+    "label": "Ga-68",
+    "value": "Ga-68"
+  },
+  {
+    "id": 90,
+    "label": "I-123",
+    "value": "I-123"
+  },
+  {
+    "id": 91,
+    "label": "In-113m",
+    "value": "In-113m"
+  },
+  {
+    "id": 92,
+    "label": "Tc-99",
+    "value": "Tc-99"
+  },
+  {
+    "id": 93,
+    "label": "Ce-144/Pr-144",
+    "value": "Ce-144/Pr-144"
+  },
+  {
+    "id": 94,
+    "label": "Ar-41",
+    "value": "Ar-41"
+  },
+  {
+    "id": 95,
+    "label": "C-11",
+    "value": "C-11"
+  },
+  {
+    "id": 96,
+    "label": "Ag-110m",
+    "value": "Ag-110m"
+  },
+  {
+    "id": 97,
+    "label": "Lu-177",
+    "value": "Lu-177"
+  },
+  {
+    "id": 98,
+    "label": "Pu-238",
+    "value": "Pu-238"
+  },
+  {
+    "id": 99,
+    "label": "Ge-68/Ga-68",
+    "value": "Ge-68/Ga-68"
+  },
+  {
+    "id": 100,
+    "label": "U-238",
+    "value": "U-238"
+  },
+  {
+    "id": 101,
+    "label": "Ru-103/Rh-103m",
+    "value": "Ru-103/Rh-103m"
+  },
+  {
+    "id": 102,
+    "label": "Ag-110m/Ag-110",
+    "value": "Ag-110m/Ag-110"
+  },
+  {
+    "id": 103,
+    "label": "Mo-99/Tc-99m",
+    "value": "Mo-99/Tc-99m"
+  },
+  {
+    "id": 104,
+    "label": "Cd-109/Ag-109m",
+    "value": "Cd-109/Ag-109m"
+  },
+  {
+    "id": 105,
+    "label": "Ba-140/La-140",
+    "value": "Ba-140/La-140"
+  },
+  {
+    "id": 106,
+    "label": "Sr-90/Y90",
+    "value": "Sr-90/Y90"
+  },
+  {
+    "id": 107,
+    "label": "W-185",
+    "value": "W-185"
+  },
+  {
+    "id": 108,
+    "label": "Bi-207",
+    "value": "Bi-207"
+  },
+  {
+    "id": 109,
+    "label": "Cm-242",
+    "value": "Cm-242"
+  },
+  {
+    "id": 110,
+    "label": "Cs-131",
+    "value": "Cs-131"
+  },
+  {
+    "id": 111,
+    "label": "Pu-242",
+    "value": "Pu-242"
+  },
+  {
+    "id": 112,
+    "label": "Cm-244",
+    "value": "Cm-244"
+  },
+  {
+    "id": 113,
+    "label": "Sb-125",
+    "value": "Sb-125"
+  },
+  {
+    "id": 114,
+    "label": "Eu-155",
+    "value": "Eu-155"
+  },
+  {
+    "id": 115,
+    "label": "Au-195",
+    "value": "Au-195"
+  },
+  {
+    "id": 116,
+    "label": "P-33",
+    "value": "P-33"
+  },
+  {
+    "id": 117,
+    "label": "Am-243",
+    "value": "Am-243"
+  },
+  {
+    "id": 118,
+    "label": "Ru-106/Rh-106",
+    "value": "Ru-106/Rh-106"
+  },
+  {
+    "id": 119,
+    "label": "U-234",
+    "value": "U-234"
+  },
+  {
+    "id": 120,
+    "label": "Multi nuclide",
+    "value": "Multi nuclide"
+  },
+  {
+    "id": 121,
+    "label": "Eu-122",
+    "value": "Eu-122"
+  },
+  {
+    "id": 122,
+    "label": "Ta-182",
+    "value": "Ta-182"
+  },
+  {
+    "id": 123,
+    "label": "U-232",
+    "value": "U-232"
+  },
+  {
+    "id": 124,
+    "label": "Ga-68/Ge-68",
+    "value": "Ga-68/Ge-68"
+  },
+  {
+    "id": 125,
+    "label": "I-124",
+    "value": "I-124"
+  },
+  {
+    "id": 126,
+    "label": "Re-186",
+    "value": "Re-186"
+  },
+  {
+    "id": 127,
+    "label": "Pa-233",
+    "value": "Pa-233"
+  },
+  {
+    "id": 128,
+    "label": "Np-237",
+    "value": "Np-237"
+  },
+  {
+    "id": 129,
+    "label": "Np-237/Pa-233",
+    "value": "Np-237/Pa-233"
+  },
+  {
+    "id": 130,
+    "label": "Th-229",
+    "value": "Th-229"
+  },
+  {
+    "id": 131,
+    "label": "U-233",
+    "value": "U-233"
+  },
+  {
+    "id": 132,
+    "label": "U-236",
+    "value": "U-236"
+  },
+  {
+    "id": 133,
+    "label": "Pu-239/Pu240",
+    "value": "Pu-239/Pu240"
+  },
+  {
+    "id": 134,
+    "label": "Cm-243",
+    "value": "Cm-243"
+  },
+  {
+    "id": 135,
+    "label": "Er-169",
+    "value": "Er-169"
+  },
+  {
+    "id": 136,
+    "label": "Nb-93m",
+    "value": "Nb-93m"
+  },
+  {
+    "id": 137,
+    "label": "Nb-94",
+    "value": "Nb-94"
+  },
+  {
+    "id": 138,
+    "label": "Pu-241",
+    "value": "Pu-241"
+  },
+  {
+    "id": 139,
+    "label": "Th-230",
+    "value": "Th-230"
+  },
+  {
+    "id": 140,
+    "label": "U-235",
+    "value": "U-235"
+  },
+  {
+    "id": 141,
+    "label": "Pu-240",
+    "value": "Pu-240"
+  },
+  {
+    "id": 142,
+    "label": "Tl-202",
+    "value": "Tl-202"
+  },
+  {
+    "id": 143,
+    "label": "Xe-127",
+    "value": "Xe-127"
+  },
+  {
+    "id": 144,
+    "label": "Xe-131m",
+    "value": "Xe-131m"
+  },
+  {
+    "id": 145,
+    "label": "Pu-239+240",
+    "value": "Pu-239+240"
+  },
+  {
+    "id": 146,
+    "label": "Ac-228",
+    "value": "Ac-228"
+  },
+  {
+    "id": 147,
+    "label": "Mn-52",
+    "value": "Mn-52"
+  },
+  {
+    "id": 148,
+    "label": "Gd-148",
+    "value": "Gd-148"
+  },
+  {
+    "id": 149,
+    "label": "Ba-140",
+    "value": "Ba-140"
+  },
+  {
+    "id": 150,
+    "label": "Ho-166",
+    "value": "Ho-166"
+  },
+  {
+    "id": 151,
+    "label": "Ar-37",
+    "value": "Ar-37"
+  },
+  {
+    "id": 152,
+    "label": "Te-123m",
+    "value": "Te-123m"
+  },
+  {
+    "id": 153,
+    "label": "Po-208",
+    "value": "Po-208"
+  },
+  {
+    "id": 154,
+    "label": "Po-209",
+    "value": "Po-209"
+  },
+  {
+    "id": 155,
+    "label": "Ra-228",
+    "value": "Ra-228"
+  },
+  {
+    "id": 156,
+    "label": "Ge-68",
+    "value": "Ge-68"
+  },
+  {
+    "id": 157,
+    "label": "Cs-137/Ba-137m",
+    "value": "Cs-137/Ba-137m"
+  },
+  {
+    "id": 256,
+    "label": "AI-26",
+    "value": "AI-26"
+  },
+  {
+    "id": 257,
+    "label": "CI-36",
+    "value": "CI-36"
+  },
+  {
+    "id": 258,
+    "label": "Ca-41",
+    "value": "Ca-41"
+  },
+  {
+    "id": 259,
+    "label": "Tc-95m/Tc-95",
+    "value": "Tc-95m/Tc-95"
+  },
+  {
+    "id": 260,
+    "label": "La-140",
+    "value": "La-140"
+  },
+  {
+    "id": 261,
+    "label": "Pa-231",
+    "value": "Pa-231"
+  },
+  {
+    "id": 262,
+    "label": "TI-201",
+    "value": "TI-201"
+  },
+  {
+    "id": 263,
+    "label": "Ra-223",
+    "value": "Ra-223"
+  },
+  {
+    "id": 264,
+    "label": "Ge/Ga-68",
+    "value": "Ge/Ga-68"
+  },
+  {
+    "id": 265,
+    "label": "Photon emitters radionuclides in the energy range 40- 2000 keV",
+    "value": "Photon emitters radionuclides in the energy range 40- 2000 keV"
+  },
+  {
+    "id": 266,
+    "label": "F-18, Cu-64, Tc-99m",
+    "value": "F-18, Cu-64, Tc-99m"
+  },
+  {
+    "id": 267,
+    "label": "F-18,",
+    "value": "F-18,"
+  },
+  {
+    "id": 268,
+    "label": "30 keV - 2700 keV",
+    "value": "30 keV - 2700 keV"
+  },
+  {
+    "id": 269,
+    "label": "Co-60, Lu-177, I-131, Ho-166, Cu-64",
+    "value": "Co-60, Lu-177, I-131, Ho-166, Cu-64"
+  },
+  {
+    "id": 270,
+    "label": "Cs-137, K-40",
+    "value": "Cs-137, K-40"
+  },
+  {
+    "id": 271,
+    "label": "Tb-161",
+    "value": "Tb-161"
+  },
+  {
+    "id": 272,
+    "label": "Co-60, I-131, Ho-166, Cu-64",
+    "value": "Co-60, I-131, Ho-166, Cu-64"
+  }
+]
