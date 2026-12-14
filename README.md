@@ -14,13 +14,34 @@ Work in progress (issue #3). The plan, decisions and milestones are in [docs/pla
 
 | Milestone | State |
 |---|---|
-| 2. Scaffold: uv project, lint, tests, CI; 2022 script moved to `legacy/` | this branch |
-| 3. Reference data extractor | next |
+| 2. Scaffold: uv project, lint, tests, CI; 2022 script moved to `legacy/` | done (#5) |
+| 3. Reference data extractor | this branch |
 | 4. Physics CMCs, `sim` and `global` profiles | |
 | 5. Curated CMC → taxon links | |
 | 6. Release workflow, first tag | |
 
 No dataset has been released yet.
+
+## Extracting
+
+```bash
+uv sync --frozen
+uv run python extract_kcdb_json.py                       # all profiles into ./source/json/<profile>/
+uv run python extract_kcdb_json.py --profile sim --dry-run --log-level DEBUG
+uv run python extract_kcdb_json.py --help
+```
+
+Each profile tree holds one JSON file per collection and a `manifest.json` (endpoint, row count, sha256 and
+whether the file changed, per collection, plus the extraction parameters). Files whose content did not change are
+not rewritten, so the Git diff of `source/json/` is the review artefact. The reference-data walk makes a few hundred
+GET requests (`--request-interval`, default 0.1 s, keeps it polite).
+
+| Collection | KCDB API | Notes |
+|---|---|---|
+| `metrology_areas` | `referenceData/metrologyArea?domainCode=PHYSICS` | |
+| `branches`, `services`, `subservices`, `individual_services` | `referenceData/{branch,service,subService,individualService}` per parent | each row gains its parent's id (`area_id`, `branch_id`, `service_id`, `subservice_id`) |
+| `quantities`, `nuclides`, `countries` | `referenceData/{quantity,nuclide,country}` | |
+| `service_classifications` | derived from the walk | id `area.branch.service.subservice.individual` (labels), plus `physics_code` and `kcdb_service_category` as used by CMC records |
 
 ## Development
 

@@ -32,7 +32,7 @@ validate_taxon_links.py                       thin CLI → tools.taxon_links
 tools/kcdb_api_extractor.py                   KcdbApiExtractConfig, KcdbApiClient, StableJsonDatasetWriter, KcdbApiExtractor
 tools/release_bundle.py                       adapted from m-layer (reproducible tarball + sha256 + notes)
 tools/taxon_links.py                          load/validate curated links against a taxonomy catalog
-profiles/sim.json, profiles/global.json       extraction parameters (areas, status, showTable, record filter)
+                                              (profiles: DEFAULT_PROFILES in tools/kcdb_api_extractor.py)
 source/json/<profile>/                        collections + manifest.json (one tree per profile)
 curation/cmc_taxon_links.json                 curated CMC → taxon links (+ manifest entry), see decision 2
 tests/                                        test_manifests, test_extractor (fake HTTP), test_taxon_links, test_release_bundle
