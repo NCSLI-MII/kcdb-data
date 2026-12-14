@@ -1,0 +1,43 @@
+name: CI
+
+# Runs on every PR and push to main (no path filter), so lint and tests always show as PR checks.
+# Same jobs as m-layer's ci.yml; a release dry run is added with release.yml (docs/plan-v1.md, milestone 6).
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  lint:
+    name: Lint
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v7
+      - name: Check uv.lock is up to date
+        run: uv lock --check
+      - name: Install dependencies
+        run: uv sync --frozen --all-groups
+      - name: Ruff (errors only)
+        run: uv run ruff check --select E9,F63,F7,F82,F811 --output-format github .
+
+  test:
+    name: Tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v7
+      - name: Install dependencies
+        run: uv sync --frozen --all-groups
+      - name: Pytest
+        run: uv run pytest -q -rs

@@ -1,2 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Editors
 *~
-*csv
+
+# Local outputs: audit/extraction reports and release builds (CI uploads them as artifacts)
+reports/
+dist/
+
+# CSV written by legacy/kcdbquery.py into the working directory
+*.csv
+kcdb_query_summary.txt
+kcdb_reference_data.json
