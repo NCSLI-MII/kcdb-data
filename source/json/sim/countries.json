@@ -1,0 +1,537 @@
+[
+  {
+    "id": 1,
+    "label": "AL",
+    "value": "Albania"
+  },
+  {
+    "id": 2,
+    "label": "AR",
+    "value": "Argentina"
+  },
+  {
+    "id": 3,
+    "label": "AT",
+    "value": "Austria"
+  },
+  {
+    "id": 4,
+    "label": "AU",
+    "value": "Australia"
+  },
+  {
+    "id": 5,
+    "label": "AZ",
+    "value": "Azerbaijan"
+  },
+  {
+    "id": 6,
+    "label": "BA",
+    "value": "Bosnia and Herzegovina"
+  },
+  {
+    "id": 7,
+    "label": "BE",
+    "value": "Belgium"
+  },
+  {
+    "id": 8,
+    "label": "BG",
+    "value": "Bulgaria"
+  },
+  {
+    "id": 9,
+    "label": "BO",
+    "value": "Bolivia"
+  },
+  {
+    "id": 10,
+    "label": "BR",
+    "value": "Brazil"
+  },
+  {
+    "id": 11,
+    "label": "BW",
+    "value": "Botswana"
+  },
+  {
+    "id": 12,
+    "label": "BY",
+    "value": "Belarus"
+  },
+  {
+    "id": 13,
+    "label": "CA",
+    "value": "Canada"
+  },
+  {
+    "id": 14,
+    "label": "CH",
+    "value": "Switzerland"
+  },
+  {
+    "id": 15,
+    "label": "CL",
+    "value": "Chile"
+  },
+  {
+    "id": 16,
+    "label": "CN",
+    "value": "China"
+  },
+  {
+    "id": 17,
+    "label": "CO",
+    "value": "Colombia"
+  },
+  {
+    "id": 18,
+    "label": "CR",
+    "value": "Costa Rica"
+  },
+  {
+    "id": 19,
+    "label": "CU",
+    "value": "Cuba"
+  },
+  {
+    "id": 20,
+    "label": "CZ",
+    "value": "Czechia"
+  },
+  {
+    "id": 21,
+    "label": "DE",
+    "value": "Germany"
+  },
+  {
+    "id": 22,
+    "label": "DK",
+    "value": "Denmark"
+  },
+  {
+    "id": 23,
+    "label": "EC",
+    "value": "Ecuador"
+  },
+  {
+    "id": 24,
+    "label": "EE",
+    "value": "Estonia"
+  },
+  {
+    "id": 25,
+    "label": "EG",
+    "value": "Egypt"
+  },
+  {
+    "id": 26,
+    "label": "ES",
+    "value": "Spain"
+  },
+  {
+    "id": 27,
+    "label": "EU",
+    "value": "European Union"
+  },
+  {
+    "id": 28,
+    "label": "FI",
+    "value": "Finland"
+  },
+  {
+    "id": 29,
+    "label": "FR",
+    "value": "France"
+  },
+  {
+    "id": 30,
+    "label": "GB",
+    "value": "United Kingdom"
+  },
+  {
+    "id": 31,
+    "label": "GE",
+    "value": "Georgia"
+  },
+  {
+    "id": 32,
+    "label": "GR",
+    "value": "Greece"
+  },
+  {
+    "id": 33,
+    "label": "HK",
+    "value": "Hong Kong, China"
+  },
+  {
+    "id": 34,
+    "label": "HR",
+    "value": "Croatia"
+  },
+  {
+    "id": 35,
+    "label": "HU",
+    "value": "Hungary"
+  },
+  {
+    "id": 36,
+    "label": "IA",
+    "value": "IAEA - International Organization"
+  },
+  {
+    "id": 37,
+    "label": "ID",
+    "value": "Indonesia"
+  },
+  {
+    "id": 38,
+    "label": "IE",
+    "value": "Ireland"
+  },
+  {
+    "id": 39,
+    "label": "IN",
+    "value": "India"
+  },
+  {
+    "id": 40,
+    "label": "IT",
+    "value": "Italy"
+  },
+  {
+    "id": 41,
+    "label": "JM",
+    "value": "Jamaica"
+  },
+  {
+    "id": 42,
+    "label": "JP",
+    "value": "Japan"
+  },
+  {
+    "id": 43,
+    "label": "KE",
+    "value": "Kenya"
+  },
+  {
+    "id": 44,
+    "label": "KR",
+    "value": "Korea, Republic of"
+  },
+  {
+    "id": 45,
+    "label": "KZ",
+    "value": "Kazakhstan"
+  },
+  {
+    "id": 46,
+    "label": "LK",
+    "value": "Sri Lanka"
+  },
+  {
+    "id": 47,
+    "label": "LT",
+    "value": "Lithuania"
+  },
+  {
+    "id": 49,
+    "label": "MA",
+    "value": "Morocco"
+  },
+  {
+    "id": 50,
+    "label": "MD",
+    "value": "Moldova, Republic of"
+  },
+  {
+    "id": 51,
+    "label": "ME",
+    "value": "Montenegro"
+  },
+  {
+    "id": 52,
+    "label": "MK",
+    "value": "North Macedonia"
+  },
+  {
+    "id": 53,
+    "label": "MX",
+    "value": "Mexico"
+  },
+  {
+    "id": 54,
+    "label": "MY",
+    "value": "Malaysia"
+  },
+  {
+    "id": 55,
+    "label": "NA",
+    "value": "Namibia"
+  },
+  {
+    "id": 56,
+    "label": "NL",
+    "value": "Netherlands"
+  },
+  {
+    "id": 57,
+    "label": "NO",
+    "value": "Norway"
+  },
+  {
+    "id": 58,
+    "label": "NZ",
+    "value": "New Zealand"
+  },
+  {
+    "id": 59,
+    "label": "PA",
+    "value": "Panama"
+  },
+  {
+    "id": 60,
+    "label": "PE",
+    "value": "Peru"
+  },
+  {
+    "id": 61,
+    "label": "PH",
+    "value": "Philippines"
+  },
+  {
+    "id": 62,
+    "label": "PL",
+    "value": "Poland"
+  },
+  {
+    "id": 63,
+    "label": "PT",
+    "value": "Portugal"
+  },
+  {
+    "id": 64,
+    "label": "PY",
+    "value": "Paraguay"
+  },
+  {
+    "id": 65,
+    "label": "RO",
+    "value": "Romania"
+  },
+  {
+    "id": 66,
+    "label": "RS",
+    "value": "Serbia"
+  },
+  {
+    "id": 67,
+    "label": "RU",
+    "value": "Russian Federation"
+  },
+  {
+    "id": 68,
+    "label": "SE",
+    "value": "Sweden"
+  },
+  {
+    "id": 69,
+    "label": "SG",
+    "value": "Singapore"
+  },
+  {
+    "id": 70,
+    "label": "SI",
+    "value": "Slovenia"
+  },
+  {
+    "id": 71,
+    "label": "SK",
+    "value": "Slovakia"
+  },
+  {
+    "id": 72,
+    "label": "TH",
+    "value": "Thailand"
+  },
+  {
+    "id": 73,
+    "label": "TN",
+    "value": "Tunisia"
+  },
+  {
+    "id": 74,
+    "label": "TR",
+    "value": "Türkiye"
+  },
+  {
+    "id": 75,
+    "label": "TW",
+    "value": "Chinese Taipei"
+  },
+  {
+    "id": 76,
+    "label": "UA",
+    "value": "Ukraine"
+  },
+  {
+    "id": 77,
+    "label": "US",
+    "value": "United States"
+  },
+  {
+    "id": 78,
+    "label": "UY",
+    "value": "Uruguay"
+  },
+  {
+    "id": 79,
+    "label": "VN",
+    "value": "Viet Nam"
+  },
+  {
+    "id": 80,
+    "label": "WM",
+    "value": "WMO - International Organization"
+  },
+  {
+    "id": 81,
+    "label": "ZA",
+    "value": "South Africa"
+  },
+  {
+    "id": 82,
+    "label": "ZM",
+    "value": "Zambia"
+  },
+  {
+    "id": 83,
+    "label": "ZW",
+    "value": "Zimbabwe"
+  },
+  {
+    "id": 128,
+    "label": "AE",
+    "value": "United Arab Emirates"
+  },
+  {
+    "id": 130,
+    "label": "BD",
+    "value": "Bangladesh"
+  },
+  {
+    "id": 131,
+    "label": "BI",
+    "value": "BIPM - International Organization"
+  },
+  {
+    "id": 132,
+    "label": "CAR",
+    "value": "CARICOM (Caribbean Community)"
+  },
+  {
+    "id": 134,
+    "label": "ET",
+    "value": "Ethiopia"
+  },
+  {
+    "id": 135,
+    "label": "GH",
+    "value": "Ghana"
+  },
+  {
+    "id": 136,
+    "label": "IL",
+    "value": "Israel"
+  },
+  {
+    "id": 137,
+    "label": "IQ",
+    "value": "Iraq"
+  },
+  {
+    "id": 138,
+    "label": "IR",
+    "value": "Iran (Islamic Republic of)"
+  },
+  {
+    "id": 140,
+    "label": "KW",
+    "value": "Kuwait"
+  },
+  {
+    "id": 142,
+    "label": "LU",
+    "value": "Luxembourg"
+  },
+  {
+    "id": 143,
+    "label": "MN",
+    "value": "Mongolia"
+  },
+  {
+    "id": 144,
+    "label": "MT",
+    "value": "Malta"
+  },
+  {
+    "id": 145,
+    "label": "MU",
+    "value": "Mauritius"
+  },
+  {
+    "id": 148,
+    "label": "OM",
+    "value": "Oman"
+  },
+  {
+    "id": 149,
+    "label": "PK",
+    "value": "Pakistan"
+  },
+  {
+    "id": 150,
+    "label": "QA",
+    "value": "Qatar"
+  },
+  {
+    "id": 151,
+    "label": "SA",
+    "value": "Saudi Arabia"
+  },
+  {
+    "id": 154,
+    "label": "SY",
+    "value": "Syrian Arab Republic"
+  },
+  {
+    "id": 156,
+    "label": "TZ",
+    "value": "Tanzania"
+  },
+  {
+    "id": 158,
+    "label": "UZ",
+    "value": "Uzbekistan"
+  },
+  {
+    "id": 191,
+    "label": "KH",
+    "value": "Cambodia"
+  },
+  {
+    "id": 192,
+    "label": "DO",
+    "value": "Dominican Republic"
+  },
+  {
+    "id": 193,
+    "label": "AM",
+    "value": "Armenia"
+  },
+  {
+    "id": 194,
+    "label": "NG",
+    "value": "Nigeria"
+  }
+]

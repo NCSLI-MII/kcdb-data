@@ -1,0 +1,194 @@
+[
+  {
+    "area_id": 1,
+    "id": 1,
+    "label": "AUV/A",
+    "value": "Sound in air"
+  },
+  {
+    "area_id": 1,
+    "id": 2,
+    "label": "AUV/V",
+    "value": "Vibration"
+  },
+  {
+    "area_id": 1,
+    "id": 3,
+    "label": "AUV/W",
+    "value": "Sound in water"
+  },
+  {
+    "area_id": 2,
+    "id": 4,
+    "label": "EM/AC",
+    "value": "AC voltage, AC current, AC and DC power"
+  },
+  {
+    "area_id": 2,
+    "id": 5,
+    "label": "EM/DC",
+    "value": "DC voltage, current, and resistance"
+  },
+  {
+    "area_id": 2,
+    "id": 6,
+    "label": "EM/Field",
+    "value": "Electric and magnetic fields"
+  },
+  {
+    "area_id": 2,
+    "id": 7,
+    "label": "EM/HV",
+    "value": "High voltage and current"
+  },
+  {
+    "area_id": 2,
+    "id": 8,
+    "label": "EM/Imped",
+    "value": "Impedance up to the MHz range"
+  },
+  {
+    "area_id": 2,
+    "id": 9,
+    "label": "EM/Mater",
+    "value": "Materials"
+  },
+  {
+    "area_id": 2,
+    "id": 10,
+    "label": "EM/OtherDC",
+    "value": "Other DC and low frequency measurements"
+  },
+  {
+    "area_id": 2,
+    "id": 11,
+    "label": "EM/RF",
+    "value": "Radio frequency measurements"
+  },
+  {
+    "area_id": 3,
+    "id": 12,
+    "label": "L/DimMet",
+    "value": "Dimensional metrology"
+  },
+  {
+    "area_id": 3,
+    "id": 13,
+    "label": "L/Laser",
+    "value": "Laser frequencies"
+  },
+  {
+    "area_id": 4,
+    "id": 14,
+    "label": "M/Dens",
+    "value": "Density"
+  },
+  {
+    "area_id": 4,
+    "id": 15,
+    "label": "M/FF",
+    "value": "Fluid flow"
+  },
+  {
+    "area_id": 4,
+    "id": 16,
+    "label": "M/Force",
+    "value": "Force"
+  },
+  {
+    "area_id": 4,
+    "id": 17,
+    "label": "M/Mass",
+    "value": "Mass, mass standards"
+  },
+  {
+    "area_id": 4,
+    "id": 18,
+    "label": "M/Pres",
+    "value": "Pressure"
+  },
+  {
+    "area_id": 4,
+    "id": 19,
+    "label": "M/Tor",
+    "value": "Torque"
+  },
+  {
+    "area_id": 5,
+    "id": 20,
+    "label": "PR/Detector",
+    "value": "Properties of detectors and sources"
+  },
+  {
+    "area_id": 5,
+    "id": 21,
+    "label": "PR/Fibre",
+    "value": "Fibre optics"
+  },
+  {
+    "area_id": 5,
+    "id": 22,
+    "label": "PR/Mater",
+    "value": "Properties of materials"
+  },
+  {
+    "area_id": 5,
+    "id": 23,
+    "label": "PR/Photo",
+    "value": "Photometry"
+  },
+  {
+    "area_id": 6,
+    "id": 24,
+    "label": "T/H",
+    "value": "Humidity"
+  },
+  {
+    "area_id": 6,
+    "id": 25,
+    "label": "T/T",
+    "value": "Temperature"
+  },
+  {
+    "area_id": 6,
+    "id": 26,
+    "label": "T/TQ",
+    "value": "Thermophysical quantities"
+  },
+  {
+    "area_id": 7,
+    "id": 27,
+    "label": "TF/F",
+    "value": "Frequency"
+  },
+  {
+    "area_id": 7,
+    "id": 28,
+    "label": "TF/TI",
+    "value": "Time interval"
+  },
+  {
+    "area_id": 7,
+    "id": 29,
+    "label": "TF/TSD",
+    "value": "Time scale difference"
+  },
+  {
+    "area_id": 4,
+    "id": 35,
+    "label": "M/Vis",
+    "value": "Viscosity"
+  },
+  {
+    "area_id": 4,
+    "id": 36,
+    "label": "M/Har",
+    "value": "Hardness"
+  },
+  {
+    "area_id": 4,
+    "id": 37,
+    "label": "M/Gra",
+    "value": "Gravity"
+  }
+]
