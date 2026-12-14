@@ -44,3 +44,7 @@ uv run --with xmltodict python legacy/kcdbquery.py --physics 1 -a EM T --country
 
 Known issues (fixed in the new extractor, not here): any value given to `--refonly`, `--ir` or `--physics` enables
 it (even `False`); individual services are read from the subservice response; reference outputs ignore `--path`.
+
+## License
+
+[CC BY-SA 4.0](LICENSE), as for m-layer.
