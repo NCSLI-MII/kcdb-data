@@ -32,7 +32,7 @@ validate_taxon_links.py                       thin CLI → tools.taxon_links
 tools/kcdb_api_extractor.py                   KcdbApiExtractConfig, KcdbApiClient, StableJsonDatasetWriter, KcdbApiExtractor
 tools/release_bundle.py                       adapted from m-layer (reproducible tarball + sha256 + notes)
 tools/taxon_links.py                          load/validate curated links against a taxonomy catalog
-profiles/sim.json, profiles/global.json       extraction parameters (areas, countries + their source and date)
+profiles/sim.json, profiles/global.json       extraction parameters (areas, status, showTable, record filter)
 source/json/<profile>/                        collections + manifest.json (one tree per profile)
 curation/cmc_taxon_links.json                 curated CMC → taxon links (+ manifest entry), see decision 2
 tests/                                        test_manifests, test_extractor (fake HTTP), test_taxon_links, test_release_bundle
@@ -41,7 +41,7 @@ legacy/kcdbquery.py, legacy/combine.sh        kept read-only until the new CLI r
 ```
 
 Names, flags and help text follow m-layer so the two tools read alike: `--output-dir`, `--dry-run`,
-`--log-level`, `--timeout`, `--max-retries`, plus KCDB-specific `--profile`, `--areas`, `--countries`.
+`--log-level`, `--timeout`, `--max-retries`, plus KCDB-specific `--profile`, `--areas`, `--status`.
 
 ## Dataset format
 
@@ -54,8 +54,8 @@ deterministic JSON, unchanged files not rewritten.
 | `branches`, `services`, `subservices`, `individual_services` | `GET referenceData/{branch,service,subService,individualService}` walked per parent | fixes the line-212 bug |
 | `service_classifications` | derived from the walk | id `area.branch.service.subservice.individual`, as today |
 | `quantities`, `nuclides` | `GET referenceData/{quantity,nuclide}` | |
-| `instruments`, `instrument_methods` | reference endpoint if the API has one, else derived from CMC records | verify in the OpenAPI spec |
-| `cmcs_physics` | `POST cmc/searchData/physics` per area and country, paged until empty | profile decides areas/countries |
+| `countries` | `GET referenceData/country` | country codes used by the search |
+| `cmcs_physics` | `POST cmc/searchData/physics` per metrology area, `pageSize` up to 10000, paged by `totalPages` | `global`: all countries; `sim`: the global records with `rmo == "SIM"` |
 
 `manifest.json` keeps m-layer's shape (`dataset_name`, `generated_at_utc`, `source`, `tool`, `summary`,
 `collections.<name>.{file,endpoint,row_count,sha256,changed}`) and adds `parameters` (profile, areas, countries,
@@ -67,8 +67,8 @@ query date, request bodies) so a release states exactly what was asked of the AP
 2. **Scaffold** — uv project, ruff, pytest, `ci.yml`; move the old script to `legacy/`; README and CLAUDE.md.
 3. **Reference data** — client with retrying session and pagination, writer, manifest; tests with recorded
    fixtures (no network in CI).
-4. **CMCs** — physics search per profile; `profiles/sim.json` with the SIM member list and its source; counts in
-   the manifest; check page size, rate limits and an RMO filter against the OpenAPI spec.
+4. **CMCs** — physics search per metrology area; `global` tree, `sim` tree filtered on `rmo`; counts and
+   `versionApiKcdb` in the manifest.
 5. **Taxon links** — seed `curation/cmc_taxon_links.json` from the 189 links in the app's demo file (keyed by
    `kcdbCode`, with KCDB `id`); validator against a pinned measurand-taxonomy tag; report links whose CMC is no
    longer in the extract.
@@ -92,8 +92,21 @@ shared pieces (`StableJsonDatasetWriter`, `release_bundle`, manifest helpers) in
 5. **Shared tooling:** copy and adapt m-layer's modules now with the same names; extract a shared package later
    only if needed.
 
-## Verify before milestone 3
+## Verified against the OpenAPI spec (API KCDB 1.0.13, 2026-12-14)
 
-The KCDB OpenAPI spec (`https://www.bipm.org/api/kcdb/v3/api-docs`): reference endpoints for instruments and
-methods, maximum `pageSize`, rate limits or terms of use, whether CMC search can filter by RMO, and the full CMC
-record fields compared with what the app stores.
+- **No instrument or instrument-method endpoints.** `instrument` and `instrumentMethod` are plain strings on each
+  physics CMC; the app's `kcdb_instrument*.json` ids are its own. The dataset carries no such collections; the app
+  derives them from the CMC records.
+- **No RMO filter in the search, but every CMC carries `rmo`.** The `sim` profile is the `global` extract filtered
+  on `rmo == "SIM"`: one set of API calls, no country list to maintain, and both trees agree by construction.
+  `countries` (`referenceData/country`) is still extracted for reference.
+- **Paging:** responses give `totalElements`, `totalPages` and `versionApiKcdb`; `pageSize` goes up to 10000.
+  Page by `totalPages`, check the record count against `totalElements`, and record `versionApiKcdb` in the manifest.
+- **Search parameters to fix and record:** `status` (Published, Archived, Deleted, Greyed out; default: Published
+  only) and `showTable` (uncertainty tables; default `false`, as the legacy script and the app use today).
+- **Record shape:** physics CMCs have flat labels and values (`branchLabel`, `serviceValue`, `physicsCode`,
+  `kcdbServiceCategory`, `quantityValue`) and unit objects (`cmcBaseUnit.unit`, …) but no reference-data ids. The
+  app links them to service classifications through `physicsCode` / `kcdbServiceCategory`.
+- **Also available, not in v1:** `chemistryAndBiology` and `radiation` search, `referenceData/{analyte,category,
+  domain,radiationMedium,radiationSource}`, `quickSearch`.
+- Still open: rate limits and terms of use (not in the spec); confirm on the first full run.
